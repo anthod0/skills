@@ -57,6 +57,4 @@ Once the user has requested the related work, decide and proceed without a confi
 
 Choices such as parameters, naming, internal control flow, non-breaking interface additions, and frontend details belong to the delegated change. Make them consistently with the existing code.
 
-When writing a spec, omit an implementation choice unless it is necessary to define the intended outcome. Do not log decisions while writing a spec; they are logged when the spec is implemented.
-
-When changing code directly, record notable decisions made on the user's behalf following [decision-log.md](./decision-log.md). Mention the logged entries in the report.
+When writing a spec, omit an implementation choice unless it is necessary to define the intended outcome.
